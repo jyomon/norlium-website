@@ -1,0 +1,100 @@
+/* Discovery Workshop education landing page */
+.education-workshop {
+  width: min(calc(100% - 2rem), 68rem);
+  margin-inline: auto;
+  padding-block: clamp(1.5rem, 5vw, 4rem);
+  color: #102846;
+}
+.education-workshop section + section { margin-top: 2rem; }
+.workshop-hero,
+.workshop-missions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+.workshop-hero {
+  align-items: center;
+  padding: clamp(1.25rem, 4vw, 2.75rem);
+  background: #e9f3ff;
+  border-radius: 1.25rem;
+}
+.workshop-hero h1 {
+  margin-top: 0;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.08;
+}
+.workshop-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+.education-workshop .workshop-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .65rem 1.1rem;
+  border-radius: .6rem;
+  background: #075bb5;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.education-workshop .workshop-button:hover { background: #084785; }
+.education-workshop a:focus-visible {
+  outline: 3px solid #102846;
+  outline-offset: 4px;
+}
+.workshop-hero-image,
+.workshop-missions img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.workshop-hero-image { border-radius: .8rem; }
+.workshop-aims {
+  padding: 1rem 1.25rem;
+  background: #fff;
+  border-left: 4px solid #075bb5;
+}
+.workshop-aims li + li { margin-top: .45rem; }
+.workshop-missions article {
+  overflow: hidden;
+  border: 1px solid #d7e3f0;
+  border-radius: .9rem;
+  background: #fff;
+}
+.workshop-missions img { aspect-ratio: 16 / 9; }
+.workshop-missions article > div { padding: 1rem 1.25rem; }
+.workshop-missions h3 { margin-top: 0; }
+
+@media (max-width: 42rem) {
+  .workshop-hero, .workshop-missions { grid-template-columns: 1fr; }
+}
+
+/* Clickable Discovery Workshop mission cards */
+.education-workshop .workshop-mission-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #d7e3f0;
+  border-radius: .9rem;
+  background: #fff;
+  color: #102846;
+  text-decoration: none;
+}
+.education-workshop .workshop-mission-card:hover,
+.education-workshop .workshop-mission-card:focus-visible {
+  border-color: #075bb5;
+  box-shadow: 0 .25rem .85rem rgba(16, 40, 70, .12);
+}
+.workshop-mission-card > div { padding: 1rem 1.25rem 0; }
+.workshop-mission-action {
+  margin-top: auto;
+  padding: .5rem 1.25rem 1.25rem;
+  color: #075bb5;
+  font-weight: 700;
+  text-decoration: underline;
+}

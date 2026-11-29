@@ -17,6 +17,7 @@
       max-width: 65ch;
     }
   </style>
+  <link rel="stylesheet" href="/education/workshop.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -114,21 +115,56 @@
 
   </header>
 
-  <main id="main-content" class="education-content">
-    <h1>Discovery Workshop</h1>
-    <p><strong>In development</strong></p>
-    <p>Discovery Workshop is a browser learning game. The first pilot
-      is being designed for children aged 8–10.</p>
+  <main id="main-content" class="education-workshop">
+    <section class="workshop-hero" aria-labelledby="workshop-title">
+      <div>
+        <h1 id="workshop-title">Discovery Workshop</h1>
+        <p>Explore maths and science through short, interactive puzzles.
+          The pilot is designed for children aged 8–10.</p>
+        <div class="workshop-actions">
+          <a class="workshop-button" href="https://workshop.norlium.co.uk/">
+            Play Discovery Workshop
+          </a>
+          <a href="/education/discovery-workshop/">About the game</a>
+        </div>
+      </div>
+      <img class="workshop-hero-image" src="/education/images/workshop-hero.jpg"
+        alt="Illustration of the Discovery Workshop">
+    </section>
 
-    <h2>What children will try</h2>
-    <ul>
-      <li><strong>Balance the Workshop.</strong> Work out what a mystery
-        box weighs by keeping both sides of a scale balanced.</li>
-      <li><strong>Shadow Lab.</strong> Predict how moving a torch will
-        change a shadow, then test the prediction.</li>
-    </ul>
-    <p>Each mission will help children practise choosing a strategy,
-      using a hint when they get stuck and explaining what worked.</p>
+    <section class="workshop-aims" aria-labelledby="workshop-aims">
+      <h2 id="workshop-aims">What children will practise</h2>
+      <ul>
+        <li><strong>Maths:</strong> Use visual models to reason about numbers and equality.</li>
+        <li><strong>Science:</strong> Make a prediction, test it and describe what happened.</li>
+        <li><strong>Study habits:</strong> Set a small goal, use a hint when stuck
+          and try a different strategy.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="workshop-missions">
+      <h2 id="workshop-missions">Try these missions</h2>
+      <div class="workshop-missions">
+        <a class="workshop-mission-card" href="https://workshop.norlium.co.uk/">
+          <img src="/education/images/balance-guide.jpg" alt="" loading="lazy">
+          <div>
+            <h3>Balance the Workshop</h3>
+            <p>Work out what a mystery box weighs by keeping both sides
+              of a scale balanced.</p>
+          </div>
+          <span class="workshop-mission-action">Open the workshop <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="workshop-mission-card" href="https://workshop.norlium.co.uk/">
+          <img src="/education/images/shadow-guide.jpg" alt="" loading="lazy">
+          <div>
+            <h3>Shadow Lab</h3>
+            <p>Predict how moving a torch will change a shadow.
+              Then test your idea and compare the results.</p>
+          </div>
+          <span class="workshop-mission-action">Open the workshop <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">

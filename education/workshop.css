@@ -5,7 +5,13 @@
   padding-block: clamp(1.5rem, 5vw, 4rem);
   color: #102846;
 }
-.education-workshop section + section { margin-top: 2rem; }
+.education-workshop section + section,
+.workshop-intro + section { margin-top: 2rem; }
+
+.workshop-intro h1 { margin-top: 0; }
+.workshop-intro p { max-width: 65ch; }
+.workshop-intro h2 { margin: 0; }
+.education-workshop :is(#workshop-aims, #games) { scroll-margin-top: 7rem; }
 .workshop-hero,
 .workshop-missions {
   display: grid;
@@ -18,7 +24,7 @@
   background: #e9f3ff;
   border-radius: 1.25rem;
 }
-.workshop-hero h1 {
+.workshop-hero :is(h1, h2) {
   margin-top: 0;
   font-size: clamp(2rem, 5vw, 3.5rem);
   line-height: 1.08;

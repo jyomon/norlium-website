@@ -5274,8 +5274,7 @@ main section#business-services > .section-intro {
 }
 
 #top.norlium-hero #support-options .support-actions {
-  align-items: center;
-  justify-items: center;
+  align-items: stretch;
 }
 
 #top.norlium-hero .hero-shop-link {
@@ -5311,21 +5310,16 @@ main section#business-services > .section-intro {
   }
 }
 
-#top .shop-delivery {
+#why-shop .shop-reasons .shop-delivery {
   display: flex;
   align-items: flex-start;
-  justify-content: center;
   gap: 4px;
-  margin: 0;
-  font-size: 14px;
-  line-height: 1.4;
-  text-align: left;
+  margin-top: 6px;
 }
 
-#top .shop-delivery svg {
+#why-shop .shop-delivery svg {
   flex-shrink: 0;
-  margin-block-start: 1px;
-  margin-inline-end: 0;
+  margin: 2px 0 0;
 }
 
 #top.norlium-hero .actions svg {
